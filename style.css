@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+}
+
+body {
+  background-color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Calculator Container */
+.calculator {
+  width: 320px;
+  background-color: #000;
+  padding: 20px;
+  border-radius: 40px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Display Screen */
+.display {
+  width: 100%;
+  height: 120px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 10px 20px;
+  color: #ffffff;
+}
+
+.display span {
+  font-size: 64px;
+  font-weight: 300;
+  line-height: 1;
+}
+
+/* Buttons Grid Layout */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* Base Button Styling */
+.btn {
+  height: 65px;
+  border-radius: 50%;
+  border: none;
+  font-size: 28px;
+  font-weight: 400;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: filter 0.2s ease;
+  user-select: none;
+}
+
+.btn:active {
+  filter: brightness(130%);
+}
+
+/* Color Categories */
+
+/* Dark Gray Numbers (1-9, .) */
+.btn.number {
+  background-color: #333333;
+  color: #ffffff;
+}
+
+/* Light Gray Top Row (AC, ±, %) */
+.btn.function {
+  background-color: #a5a5a5;
+  color: #000000;
+}
+
+/* Orange Side Operators (+, −, ×, ÷, =) */
+.btn.operator {
+  background-color: #ff9f0a;
+  color: #ffffff;
+  font-size: 32px;
+}
+
+/* Double-width Zero Button */
+.btn.zero {
+  grid-column: span 2;
+  border-radius: 35px;
+  justify-content: flex-start;
+  padding-left: 26px;
+}
